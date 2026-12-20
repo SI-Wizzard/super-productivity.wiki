@@ -1,16 +1,12 @@
-<!-- pyml disable md041 -->
-## New Users: Start Here
+# Super Productivity documentation
 
-Check out [[1.01-First-Steps]] where we will teach you:
+The documentation has moved to the Super Productivity website:
 
-- how to use Super Productivity in the web app.
-- how to install the desktop or mobile app.
-- how to find other resources once you are done with the basics.
+**[Super Productivity documentation](https://super-productivity.com/docs/)**
 
-## Devs and Contributors: Start Here
+- [Quickstarts](https://super-productivity.com/docs/tutorials/)
+- [How-to guides](https://super-productivity.com/docs/how-to/)
+- [Reference](https://super-productivity.com/docs/reference/)
+- [Concepts](https://super-productivity.com/docs/explanation/)
 
-**Run and build:**
-
-- [[2.11-Run-the-Development-Server]] (local and Codespaces)
-- [[2.13-Run-with-Docker]]
-- [[2.12-Package-the-App]], [[2.14-Build-for-Android]]
+The GitHub Wiki is no longer updated.
